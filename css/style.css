@@ -1,0 +1,47 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.form-label{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.crud{
+    width: 100%;
+    height: 100vh;
+background: linear-gradient(135deg, #dbeafe, #f5d0fe);
+}
+
+.editBtn2{
+    display: none;
+}
+
+.allpost{
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 20px;
+}
+
+.card{
+    background: transparent !important;
+    border: none;
+box-shadow: 
+0 10px 25px rgba(148, 153, 158, 0.3),
+0 5px 10px rgba(0, 0, 0, 0.2);
+border-radius: 15px;
+}
+
+.card-title{
+    color: rgb(19, 66, 153);
+    font-weight: 700;
+}
+.ne,.ce{
+    color: red;
+    font-size: 20px;
+}
+
+.content{
+    padding-top: 50px;
+}
